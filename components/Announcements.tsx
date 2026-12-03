@@ -35,11 +35,11 @@ export default async function Announcements() {
               className="bg-white rounded-lg shadow hover:shadow-lg transition-shadow duration-300 overflow-hidden"
             >
               {announcement.image_url && (
-                <div className="h-40 overflow-hidden">
+                <div className="w-full">
                   <img
                     src={announcement.image_url}
                     alt={announcement.title}
-                    className="w-full h-full object-cover"
+                    className="w-full h-auto block"
                   />
                 </div>
               )}

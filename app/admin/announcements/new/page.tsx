@@ -118,7 +118,7 @@ export default function NewAnnouncementPage() {
             />
             {uploading && <p className="text-sm text-blue-600 mt-1">Uploading...</p>}
             {imageUrl && (
-              <img src={imageUrl} alt="Preview" className="mt-2 h-32 object-cover rounded" />
+              <img src={imageUrl} alt="Preview" className="mt-2 w-full h-auto rounded" />
             )}
           </div>
 
